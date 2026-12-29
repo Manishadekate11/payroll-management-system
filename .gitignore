@@ -28,3 +28,6 @@ application-local.yml
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Keep local database configuration private
+src/main/resources/application.properties
