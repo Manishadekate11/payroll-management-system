@@ -7,7 +7,7 @@ class EmployeePhoto {
     @Id
     public Long employeeId;
     public String type;
-    @Lob @Column(columnDefinition = "MEDIUMBLOB")
+     @Column(length = 16777215)
     public byte[] data;
 }
 

@@ -30,4 +30,4 @@ application-local.yml
 Thumbs.db
 
 # Keep local database configuration private
-src/main/resources/application.properties
+ git add src/main/resources/application.properties

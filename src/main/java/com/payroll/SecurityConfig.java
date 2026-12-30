@@ -27,7 +27,8 @@ class SecurityConfig {
         return http.csrf(c -> c.disable())
             .authorizeHttpRequests(a -> a.requestMatchers("/error").permitAll()
                 .requestMatchers("/api/me", "/api/me/**").hasRole("EMPLOYEE")
-                .anyRequest().hasRole("ADMIN"))
+                    .requestMatchers("/api/**").hasRole("ADMIN")
+                    .anyRequest().permitAll())
             .httpBasic(h -> h.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
             .build();
     }
