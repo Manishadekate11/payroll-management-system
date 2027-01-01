@@ -1,4 +1,4 @@
-<img width="1888" height="882" alt="Screenshot 2027-01-01 134546" src="https://github.com/user-attachments/assets/e6aa15e3-4b1c-4be2-b191-26af4ef79ebd" /><img width="1888" height="882" alt="Screenshot 2027-01-01 134546" src="https://github.com/user-attachments/assets/44485500-ce69-45bb-a642-6b7e17e4c0ff" /><div align="center">
+ 
 
 # 💼 PayrollPro: Payroll Management System
 
