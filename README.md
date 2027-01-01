@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1888" height="882" alt="Screenshot 2027-01-01 134546" src="https://github.com/user-attachments/assets/e6aa15e3-4b1c-4be2-b191-26af4ef79ebd" /><img width="1888" height="882" alt="Screenshot 2027-01-01 134546" src="https://github.com/user-attachments/assets/44485500-ce69-45bb-a642-6b7e17e4c0ff" /><div align="center">
 
 # 💼 PayrollPro: Payroll Management System
 
@@ -101,20 +101,31 @@ Open `http://localhost:5173`. Sign in as `admin` with your `ADMIN_PASSWORD`. Emp
 A multi-stage `Dockerfile` builds the React app, packages it inside Spring Boot and runs both as one service on **Render**. The database is **PostgreSQL on Aiven**. Connection details and passwords are supplied as environment variables: `DB_URL`, `DB_USER`, `DB_PASSWORD` and `ADMIN_PASSWORD`.
 
 ## 📸 Screenshots
+### Home page
+![Home]
+<img width="1897" height="870" alt="Screenshot 2027-01-01 140229" src="https://github.com/user-attachments/assets/959fcce1-66d7-40f2-be23-3fd0231b2984" />
 
 ### Admin dashboard
 ![Admin dashboard]
 <img width="1913" height="860" alt="Screenshot 2027-01-01 134406" src="https://github.com/user-attachments/assets/e9d0092c-f4b6-473d-b443-2f650cc79938" />
 
+### Mark Attendance
+![Mark Attendance]
+<img width="1913" height="857" alt="Screenshot 2027-01-01 134425" src="https://github.com/user-attachments/assets/f0f7040b-3cc9-4e65-9a9c-b7777832069b" />
 
 ### Salary slip
 ![Salary slip]
 <img width="1892" height="867" alt="Screenshot 2027-01-01 134507" src="https://github.com/user-attachments/assets/2a9e359f-cc7c-4366-a08a-1662895d3569" />
 
+### Employee dashboard
+![Employee dashboard]
+<img width="1888" height="882" alt="Screenshot 2027-01-01 134546" src="https://github.com/user-attachments/assets/3bed2d95-ba6a-4191-b37b-06435384acc2" />
 
-### Home page
-![Home]
-<img width="1897" height="870" alt="Screenshot 2027-01-01 140229" src="https://github.com/user-attachments/assets/959fcce1-66d7-40f2-be23-3fd0231b2984" />
+### Employee My Attendance
+![Employee My Attendance]
+<img width="1893" height="882" alt="Screenshot 2027-01-01 134612" src="https://github.com/user-attachments/assets/043f73d4-3290-4990-b885-78c1d45be9a3" />
+
+ 
 
 
 ## 🔭 Future improvements
