@@ -103,13 +103,19 @@ A multi-stage `Dockerfile` builds the React app, packages it inside Spring Boot 
 ## 📸 Screenshots
 
 ### Admin dashboard
-![Admin dashboard](screenshots/dashboard.png)
+![Admin dashboard]
+<img width="1913" height="860" alt="Screenshot 2027-01-01 134406" src="https://github.com/user-attachments/assets/e9d0092c-f4b6-473d-b443-2f650cc79938" />
+
 
 ### Salary slip
-![Salary slip](screenshots/slip.png)
+![Salary slip]
+<img width="1892" height="867" alt="Screenshot 2027-01-01 134507" src="https://github.com/user-attachments/assets/2a9e359f-cc7c-4366-a08a-1662895d3569" />
+
 
 ### Home page
-![Home](screenshots/home.png)
+![Home]
+<img width="1897" height="870" alt="Screenshot 2027-01-01 140229" src="https://github.com/user-attachments/assets/959fcce1-66d7-40f2-be23-3fd0231b2984" />
+
 
 ## 🔭 Future improvements
 
